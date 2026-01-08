@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Education | Afiq Akmal</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Custom styling untuk besarkan gambar dan kemaskan layout */
+    .content-card {
+        padding: 50px;
+        gap: 60px; /* Jarak antara gambar dan teks */
+    }
+
+    .large-img {
+        width: 450px !important; /* Gambar lagi besar */
+        height: 300px;
+        object-fit: cover; /* Supaya gambar tak penyek */
+        border-radius: 25px;
+        border: 5px solid white;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    .edu-button {
+        display: inline-block;
+        padding: 12px 25px;
+        background-color: #000000;
+        color: #add8e6 !important;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        border: 2px solid black;
+        transition: 0.3s;
+        font-size: 0.9em;
+        text-transform: uppercase;
+    }
+
+    .edu-button:hover {
+        background-color: #ffffff;
+        color: #000000 !important;
+        transform: scale(1.05);
+    }
+
+    h2 {
+        margin-top: 0;
+        font-size: 2em;
+        border-bottom: 2px solid black;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .text-area ul {
+        margin-top: 15px;
+        font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Education</h1>
+</header>
+
+<nav class="menu">
+  <ul>
+    <li><a href="index.html" target="_blank">Home</a></li>
+    <li><a href="about.html" target="_blank">About Me</a></li>
+    <li><a href="skills.html" target="_blank">Skills</a></li>
+    <li><a href="experience.html" target="_blank">Experience</a></li>
+    <li><a href="education.html" target="_blank">Education</a></li>
+    <li><a href="achievement.html" target="_blank">Achievement</a></li>
+    <li><a href="gallery.html" target="_blank">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="content-card">
+    <img src="images/vi.jpeg" alt="Victoria Institution" class="large-img">
+    <div class="text-area">
+      <a href="https://en.wikipedia.org/wiki/Victoria_Institution" target="_blank" class="edu-button">Explore V.I. History</a>
+      <h2>Victoria Institution</h2>
+      <p><strong>Secondary Education | 2017 - 2021</strong></p>
+      <p>Attending Victoria Institution as a boarding student was a transformative experience that instilled in me deep life lessons regarding discipline, independence, and strong camaraderie.</p>
+      <ul>
+        <li><strong>Club President:</strong> Led three different clubs, overseeing various school events.</li>
+        <li><strong>Rugby Team Captain:</strong> Responsible for leading the team and fostering a championship mentality.</li>
+        <li><strong>Hostel Prefect:</strong> Entrusted with maintaining student welfare and hostel discipline.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="content-card">
+    <div class="text-area">
+      <a href="https://kelantan.uitm.edu.my/index.php/en/" target="_blank" class="edu-button">Visit UiTM Kelantan</a>
+      <h2>UiTM Machang</h2>
+      <p><strong>Diploma in Information Management | 2023 - Present</strong></p>
+      <p>Currently specializing in the professional and technical aspects of information management to prepare for a career in the digital era.</p>
+      <ul>
+        <li><strong>Records Management:</strong> Systematic techniques for digital and physical information.</li>
+        <li><strong>Technical Proficiency:</strong> Core skills in web development and database management.</li>
+        <li><strong>Leadership:</strong> Actively involved in campus activities to sharpen communication skills.</li>
+      </ul>
+    </div>
+    <img src="images/uitm.png" alt="UiTM Machang" class="large-img">
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 AFIQ AKMAL bin IBRAHIM | ASSIGNMENT IMD318</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Afiq Akmal</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+    .welcome-gif {
+      margin-top: 20px;
+      max-width: 250px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .social-btn {
+      background: #1a1a1a;
+      color: #d4af37;
+      padding: 8px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 0.8em;
+      transition: background-color 0.3s, color 0.3s;
+      border: 1px solid #d4af37;
+    }
+
+    .social-btn:hover {
+      background-color: #d4af37;
+      color: #1a1a1a;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>INDIVIDUAL ASSIGNMENT IMD138</h1>
+  <p>Diploma in Information Management | IMD318</p>
+  <img src="animation/welcome.gif" class="welcome-gif" alt="Welcome GIF"> 
+</header>
+
+<nav class="menu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="achievement.html">Achievement</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="content-card">
+    <img src="images/profile.jpeg" class="profile-main" alt="Afiq Akmal">
+    
+    <div class="text-area">
+      <h2>Welcome to My E-Portfolio</h2>
+      <p>
+        This personal resume website is created for the <strong>IMD318 individual assignment</strong>. 
+        It showcases my background, skills, education, experience, and achievements as a student 
+        of Information Management at UiTM.
+      </p>
+      
+      <div style="margin-top: 20px; border-top: 1px dashed #000; padding-top: 15px;">
+        <p>📍 <strong>Location:</strong> Machang, Kelantan (UiTM Cawangan Kelantan)</p>
+        <p>📧 <strong>Email:</strong> afiqakmal@student.uitm.edu.my</p>
+        <p>🎓 <strong>Current Status:</strong> Semester 5 Student</p>
+      </div>
+
+      <p style="margin-top: 20px;">Feel free to explore my journey through the navigation menu above!</p>
+      
+      <div style="margin-top: 25px; display: flex; gap: 10px;">
+         <a href="https://www.instagram.com/afq.aklm/#" target="_blank" class="social-btn">Instagram</a>
+      </div>
+    </div>
+  </div>
+  
+  <div style="text-align: center; margin: 20px 0;">
+    <button onclick="muteAudio()" style="padding: 10px 20px; border-radius: 5px; cursor: pointer; background: #1a1a1a; color: #d4af37; border: 1px solid #d4af37;">
+        Silence (Mute)
+    </button>
+    <button onclick="unmuteAudio()" style="padding: 10px 20px; border-radius: 5px; cursor: pointer; background: #d4af37; color: #1a1a1a; border: 1px solid #000;">
+        Unmute (Play)
+    </button>
+</div>
+
+<div style="text-align: center;">
+    <audio id="bgMusic" controls loop style="width: 300px;">
+        <source src="music/jazz.mp3" type="audio/mpeg">
+        Your Browser does not support audio element
+    </audio>
+</div>
+</main>
+
+<footer>
+  <p>&copy; 2026 AFIQ AKMAL bin IBRAHIM | UiTM Machang, Kelantan</p>
+  <p style="font-size: 0.8em; margin-top: 5px;">Faculty of Information Management</p>
+</footer>
+
+</body>
+</html>

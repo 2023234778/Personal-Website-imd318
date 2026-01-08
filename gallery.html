@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | Afiq Akmal</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h2 {
+            background: #333;
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+        }
+
+        .gallery-wrapper {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 20px;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .gallery-card {
+            flex: 1;
+            min-width: 200px;
+            max-width: 220px;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-card:hover {
+            background-color: yellow;
+            transform: translateY(-10px);
+            border-color: #000;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .gallery-card p {
+            margin-top: 12px;
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        /* GIF Section */
+        .gif-section {
+            text-align: center;
+            border: 2px dashed #333;
+            padding: 30px;
+            border-radius: 10px;
+            background: #fffef0;
+            margin-top: 20px;
+        }
+
+        .gallery-gif {
+            width: 60%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .gif-text {
+            margin-top: 15px;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Life Gallery</h1>
+</header>
+
+<nav class="menu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievement.html">Achievement</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+</nav>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+
+    <h2> Gallery Dump</h2>
+    
+    <div class="gallery-wrapper">
+        <div class="gallery-card">
+            <img src="images/rugby.jpeg" alt="Rugby">
+            <p><strong>Gathering Before Final Match</strong><br>Representing the team on the field.</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/raya.jpeg" alt="Family">
+            <p><strong>Hari Raya</strong><br>Big family gathering moments.</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/classmate.jpeg" alt="Diploma Class">
+            <p><strong>Diploma Class</strong><br>Life at UiTM Machang with classmates.</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/pkbm.jpeg" alt="Staff Sergeant">
+            <p><strong>Staff Sergeant</strong><br>Serving in PKBM (Darat).</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/lastday.jpeg" alt="Internship">
+            <p><strong>Last Day Intern</strong><br>Final moment with the clerks at LSAS.</p>
+        </div>
+    </div>
+
+   <h2></h2>
+    <div class="gif-section" style="background: rgba(255,255,255,0.95); padding: 40px; border-radius: 24px; border: 1px dashed black; margin-top: 30px;">
+        <p style="color: black; font-weight: bold; margin-bottom: 25px; font-size: 1.1em;">Digital Highlights & Animations</p>
+        
+        <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+            <div style="text-align: center;">
+                <img src="animation/globe.gif" alt="gif of globe" width="200" style="border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <p style="color: #333; font-size: 0.85em; margin-top: 10px;">Global Connection</p>
+            </div>
+
+            <div style="text-align: center;">
+                <img src="animation/ghost.gif" alt="gif of ghost" width="200" style="border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <p style="color: #333; font-size: 0.85em; margin-top: 10px;">Digital Milestones</p>
+            </div>
+
+            <div style="text-align: center;">
+                <img src="animation/thank.gif" alt="gif of thank you" width="200" style="border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <p style="color: #333; font-size: 0.85em; margin-top: 10px;">Creative Journey</p>
+            </div>
+        </div>
+        
+        <p style="color: #555; margin-top: 30px; font-style: italic; border-top: 1px solid #ddd; padding-top: 15px;">
+           
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 AFIQ AKMAL bin IBRAHIM | ASSIGNMENT IMD318</p>
+</footer>
+
+</body>
+</html>
